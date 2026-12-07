@@ -127,7 +127,11 @@ repository link and the video link before the deadline.
    ```bash
    python -m pytest -v
    ```
-4. Optional LLM mode (runs automatically when `LLM_BASE_URL`, `LLM_MODEL`, or `LLM_API_KEY` are set, or when local Ollama is running on `localhost:11434`; otherwise uses the built-in deterministic extractive fallback):
+4. Run the interactive CLI demo (runs sample questions including refusals, then lets you ask your own):
+   ```bash
+   python demo.py
+   ```
+5. Optional LLM mode (runs automatically when `LLM_BASE_URL`, `LLM_MODEL`, or `LLM_API_KEY` are set, or when local Ollama is running on `localhost:11434`; otherwise uses the built-in deterministic extractive fallback):
    ```python
    from assistant import answer
    print(answer("How many earned leaves do I get?"))
